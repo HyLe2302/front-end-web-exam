@@ -1,0 +1,125 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+.main-layout {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 270px;
+    height: 100%;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 767.98px) {
+    .sidebar {
+        position: fixed;
+        z-index: 1045;
+    }
+    .offcanvas-md {
+        visibility: hidden;
+    }
+    .offcanvas-md.show {
+        visibility: visible;
+    }
+}
+
+.table_thead th{
+    background-color: rgb(42, 63, 84) !important;
+    color: white !important;
+}
+ 
+.reason-column{
+    max-width: 250px;
+    white-space: normal;
+    word-break: break-word;
+    padding: 10px;
+}   
+
+.action-btn {
+    min-width: 110px;
+    height: 32px;
+    white-space: nowrap;
+}
+
+.badge-new {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 11px;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(
+        90deg,
+        #ff1744,
+        #ff6d00,
+        #ffea00,
+        #00e676,
+        #00b0ff,
+        #d500f9
+    );
+    background-size: 400% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.15);
+    animation: gradientText 2.5s linear infinite;
+}
+
+.badge-new::before {
+    content: "✨";
+    font-size: 10px;
+    font-style: normal;
+}
+
+@keyframes gradientText {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 400% center;
+    }
+}
+
+
+
+
+.sidebar {
+    background: linear-gradient(180deg, #1f2d3d 0%, #2a3f54 100%) !important;
+}
+
+.sidebar .nav-link {
+    border-radius: 10px;
+    padding: 10px 14px;
+    transition: all 0.25s ease;
+    font-weight: 500;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255,255,255,0.08);
+    transform: translateX(4px);
+}
+
+.sidebar .nav-link.active {
+    background: linear-gradient(90deg, #0d6efd, #3b82f6);
+    color: #fff !important;
+    box-shadow: 0 4px 10px rgba(13,110,253,0.3);
+}
+
+.sidebar .nav-link i {
+    width: 20px;
+    text-align: center;
+}
